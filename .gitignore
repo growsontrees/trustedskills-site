@@ -41,3 +41,4 @@ next-env.d.ts
 
 # GitHub account pin (local tooling)
 .gh-account
+.claude/settings.local.json
