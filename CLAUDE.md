@@ -58,11 +58,11 @@ Uses Next.js App Router with ISR. Key routes:
 |---|---|
 | `/` | Homepage (featured skills, categories, stats) |
 | `/skills` | Paginated skill browser with client-side search |
-| `/skills/[slug]` | Skill detail page (ISR, top 5000 pre-rendered) |
+| `/skills/[slug]` | Skill detail page (ISR, top 1000 pre-rendered) |
 | `/skills/category/[category]/[page]` | Category-filtered listing |
 | `/tier/[tier]/[page]` | Filter by verification tier |
 | `/platform/[platform]/[page]` | Filter by platform |
-| `/reviews` / `/reviews/[slug]` | Hardcoded editorial reviews (`lib/reviews-content.ts`) |
+| `/reviews` / `/reviews/[slug]` | Editorial reviews (`content/reviews/*.json`, loaded by `lib/reviews.ts`) |
 | `/docs` / `/docs/[...slug]` | Documentation pages (`lib/docs-content.ts`) |
 
 Skill detail pages use `revalidate = 86400` (24h ISR) with `dynamicParams = true` to allow on-demand rendering for slugs outside the top 1000 by installs (`generateStaticParams`; cut from 5000 because the enriched long descriptions made each page about 3x larger). The page does not render related skills; they were dropped to avoid ISR body-too-large errors.
