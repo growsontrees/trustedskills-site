@@ -23,10 +23,12 @@ const ink = {
   750: "#20242c",
   700: "#282d36",
   650: "#333944",
-  // text
-  600: "#454c59",
-  500: "#5f6775",
-  450: "#767f8d",
+  // text. Every step from 600 up clears WCAG AA (4.5:1) on ink-800, the
+  // lightest surface text sits on; the hierarchy below 400 is carried by size
+  // and weight, not by dimming past the floor.
+  600: "#7d8694",
+  500: "#838c9a",
+  450: "#8a93a1",
   400: "#8d96a4",
   300: "#aeb6c2",
   200: "#ccd2da",

@@ -172,7 +172,7 @@
   padding-left: 0.25rem;
 }
 .doc-content li::marker {
-  color: #5f6775;
+  color: #838c9a;
 }
 
 .doc-content strong {
@@ -256,7 +256,7 @@
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.06em;
-  color: #767f8d;
+  color: #8a93a1;
   border-bottom: 1px solid #20242c;
 }
 
